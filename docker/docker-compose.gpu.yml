@@ -1,0 +1,14 @@
+# Ajout de la carte NVIDIA. Utilisé par Demarrer.bat (Docker Desktop avec WSL 2) et par demarrer.sh
+# (Linux, avec le NVIDIA Container Toolkit) quand une carte NVIDIA est détectée.
+services:
+  montage:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu, compute, video, utility]
+    environment:
+      # « video » donne accès à l'encodeur NVENC dans le conteneur.
+      - NVIDIA_DRIVER_CAPABILITIES=compute,video,utility

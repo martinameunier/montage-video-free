@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logiciel de montage</title>
+  <link rel="stylesheet" href="/polices/polices.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="page-accueil">
+  <header>
+    <h1>Logiciel de montage</h1>
+    <span id="version">Accueil</span>
+    <a class="lien-notice" href="/notice.html" target="_blank">Notice d'utilisation</a>
+  </header>
+  <main>
+    <section class="large">
+      <h2>Éditeur visuel</h2>
+      <p class="detail">Crée et monte tes vidéos : aperçu en direct, timeline, textes, photos, musiques et effets.</p>
+      <p><a class="bouton-lien" href="/editeur.html"><button type="button">Ouvrir l'éditeur</button></a></p>
+    </section>
+    <section>
+      <h2>État du système</h2>
+      <div id="etat">Vérification…</div>
+    </section>
+
+    <section>
+      <h2>Vidéo de test</h2>
+      <p class="detail">Exporte une vidéo de 5 secondes en 1080 × 1920 pour vérifier le moteur, les polices et l'encodage. Le fichier est enregistré dans le dossier <b>exports</b> du logiciel.</p>
+      <button id="exporter">Exporter la vidéo de test</button>
+      <div class="barre"><div id="progression"></div></div>
+      <div id="suivi" class="detail"></div>
+      <div id="resultat"></div>
+    </section>
+
+    <section class="large">
+      <h2>Bibliothèque de médias</h2>
+      <div class="depot" id="depot">
+        <b>Glisse tes photos, musiques ou vidéos ici</b>, ou clique pour les choisir.<br>
+        <span class="detail">Images : PNG, JPG, WEBP, GIF · Musiques : MP3, WAV, OGG, M4A, AAC, FLAC · Vidéos : MP4, MOV, WEBM, MKV</span>
+        <input type="file" id="fichiers" multiple accept="image/*,audio/*,video/*,.mkv,.flac" hidden>
+      </div>
+      <div class="envois" id="envois"></div>
+      <div class="onglets" id="onglets">
+        <button data-type="images" class="actif">Photos</button>
+        <button data-type="musiques">Musiques</button>
+        <button data-type="videos">Vidéos</button>
+      </div>
+      <div class="medias" id="medias"></div>
+    </section>
+
+    <section class="large">
+      <h2>Polices libres installées</h2>
+      <p class="detail">Toutes sous licence libre (SIL Open Font License ou Apache 2.0), utilisables dans tes vidéos, y compris commerciales. La licence de chacune est dans son dossier.</p>
+      <div id="polices">Chargement…</div>
+    </section>
+  </main>
+
+  <script src="/accueil.js"></script>
+</body>
+</html>

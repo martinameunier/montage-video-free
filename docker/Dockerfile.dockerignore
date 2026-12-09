@@ -1,0 +1,6 @@
+# Fichiers du dossier « code » à ne pas envoyer à la construction de l'image.
+node_modules
+build
+public/polices
+installation/node
+donnees

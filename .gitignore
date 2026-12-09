@@ -1,0 +1,10 @@
+node_modules/
+build/
+code/public/polices/
+code/installation/node/
+donnees/
+.env
+*.log
+/exports/
+.DS_Store
+/Montage-public

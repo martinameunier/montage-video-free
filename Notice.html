@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notice d'utilisation · Logiciel de montage</title>
+  <!-- Le style vient du logiciel : la notice s'ouvre telle quelle depuis le dossier, ou depuis le logiciel (lien « Notice »). -->
+  <link rel="stylesheet" href="code/interface/style.css">
+</head>
+<body class="page-notice">
+<header>
+  <h1>Logiciel de montage</h1>
+  <p>Notice d'utilisation</p>
+</header>
+
+<nav>
+  <b>Sommaire</b>
+  <ol>
+    <li><a href="#installer">Installer et démarrer</a></li>
+    <li><a href="#accueil">La page d'accueil</a></li>
+    <li><a href="#editeur">L'éditeur en un coup d'œil</a></li>
+    <li><a href="#premier">Ton premier montage, pas à pas</a></li>
+    <li><a href="#elements">Textes, images, vidéos et musique</a></li>
+    <li><a href="#effets">Les effets</a></li>
+    <li><a href="#timeline">La timeline</a></li>
+    <li><a href="#formats">Les formats</a></li>
+    <li><a href="#visionner">Visionner et exporter</a></li>
+    <li><a href="#claude">Travailler avec Claude</a></li>
+    <li><a href="#fichiers">Où sont mes fichiers ?</a></li>
+    <li><a href="#raccourcis">Raccourcis clavier</a></li>
+    <li><a href="#problemes">En cas de problème</a></li>
+  </ol>
+</nav>
+
+<main>
+<section id="installer">
+  <h2>1. Installer et démarrer</h2>
+  <p>Ouvre le dossier de ton système, puis lance les fichiers dans cet ordre :</p>
+  <table>
+    <tr><th>Système</th><th>Une seule fois</th><th>À chaque utilisation</th><th>Pour mettre à jour</th></tr>
+    <tr><td>Windows</td><td><code>Windows/Installer.bat</code></td><td><code>Windows/Demarrer.bat</code></td><td><code>Windows/Mettre-a-jour.bat</code></td></tr>
+    <tr><td>Mac</td><td><code>Mac/Installer.command</code></td><td><code>Mac/Demarrer.command</code></td><td><code>Mac/Mettre-a-jour.command</code></td></tr>
+    <tr><td>Linux</td><td><code>Linux/installer.sh</code></td><td><code>Linux/demarrer.sh</code></td><td><code>Linux/mettre-a-jour.sh</code></td></tr>
+  </table>
+  <p>L'installation prend quelques minutes et ne demande aucun droit administrateur. Au démarrage,
+    une fenêtre s'ouvre et ton navigateur affiche le logiciel sur <code>http://localhost:3000</code>.</p>
+  <p class="astuce"><b>Laisse cette fenêtre ouverte</b> pendant que tu travailles. La fermer arrête le logiciel.</p>
+  <p>Le guide complet (configuration, carte graphique, dépannage) est dans <code>docs/INSTALLATION.md</code>.</p>
+</section>
+
+<section id="accueil">
+  <h2>2. La page d'accueil</h2>
+  <ul>
+    <li><b>Ouvrir l'éditeur</b> : crée ou ouvre tes projets.</li>
+    <li><b>État du système</b> : vérifie que tout est prêt. La ligne « Encodage vidéo » dit si la carte graphique (ou la puce du Mac) accélère les exports.</li>
+    <li><b>Vidéo de test</b> : exporte une vidéo de 5 secondes pour vérifier que tout fonctionne.</li>
+    <li><b>Bibliothèque de médias</b> : dépose tes photos, musiques et vidéos pour les ranger dans le logiciel.</li>
+  </ul>
+</section>
+
+<section id="editeur">
+  <h2>3. L'éditeur en un coup d'œil</h2>
+  <table>
+    <tr><th>Zone</th><th>À quoi elle sert</th></tr>
+    <tr><td>En haut</td><td>Retour aux projets, annuler et rétablir, état de l'enregistrement, <b>▶ Visionner</b>, <b>Exporter la vidéo</b>.</td></tr>
+    <tr><td>À gauche</td><td>La bibliothèque : <b>Texte</b>, <b>Médias</b> (tes fichiers) et <b>Effets</b>.</td></tr>
+    <tr><td>Au centre</td><td>L'aperçu en direct : c'est exactement ce qui sera exporté.</td></tr>
+    <tr><td>À droite</td><td>Les réglages de l'élément sélectionné ; sans sélection, ceux du projet (nom, durée, format, fond, musique).</td></tr>
+    <tr><td>En bas</td><td>La timeline : chaque élément est une barre sur une piste.</td></tr>
+  </table>
+</section>
+
+<section id="premier">
+  <h2>4. Ton premier montage, pas à pas</h2>
+  <ol>
+    <li>Sur l'accueil, clique sur <b>Ouvrir l'éditeur</b>, puis crée un projet : un nom, un format (vertical pour les réseaux sociaux) et une durée.</li>
+    <li>Dans <b>Médias</b>, dépose une photo, puis clique dessus : elle s'ajoute à la tête de lecture.</li>
+    <li>Dans <b>Texte</b>, ajoute un texte. Écris-le à droite, choisis la police, la taille et la couleur.</li>
+    <li>Déplace le texte dans l'aperçu avec la <b>poignée ronde</b>.</li>
+    <li>À droite, choisis une <b>apparition</b> (par exemple « machine à écrire ») et une <b>disparition</b>.</li>
+    <li>Dans les réglages du projet (clique dans le vide de la timeline pour tout désélectionner), choisis une <b>musique</b>.</li>
+    <li>Clique sur <b>▶ Visionner</b> pour voir le résultat, puis sur <b>Exporter la vidéo</b>.</li>
+  </ol>
+  <p class="astuce">Tout s'enregistre tout seul, quelques instants après chaque changement.</p>
+</section>
+
+<section id="elements">
+  <h2>5. Textes, images, vidéos et musique</h2>
+  <ul>
+    <li><b>Ajouter</b> : clique sur un objet de la bibliothèque (il se place à la tête de lecture), ou fais-le glisser sur la timeline.</li>
+    <li><b>Importer</b> : dépose tes fichiers dans l'onglet Médias (ou sur la page d'accueil). Un fichier existant n'est jamais remplacé : le nouveau devient « photo (2).png ».</li>
+    <li><b>Régler</b> : sélectionne l'élément, ses réglages s'affichent à droite (contenu, temps, position, taille, effets).</li>
+    <li><b>Musique</b> : elle se règle dans les propriétés du projet (volume, fondu d'entrée et de sortie, début dans le fichier).</li>
+    <li><b>Dupliquer, supprimer</b> : boutons en bas des réglages de l'élément, ou <code>Ctrl + D</code> et <code>Suppr</code>.</li>
+  </ul>
+</section>
+
+<section id="effets">
+  <h2>6. Les effets</h2>
+  <p>Le logiciel propose près d'une centaine d'effets, rangés par famille :</p>
+  <ul>
+    <li><b>Apparitions et disparitions</b> : fondu, glisser, machine à écrire, pop, mot par mot…</li>
+    <li><b>Mouvements</b> : flottement, balancement, pulsation, Ken Burns…</li>
+    <li><b>Filtres</b> : noir et blanc, sépia, flou…</li>
+    <li><b>Superpositions et éléments</b> : neige, pluie, confettis, bulles de dialogue, cadres…</li>
+    <li><b>Transitions et caméra</b>.</li>
+  </ul>
+  <p><b>Survole un effet</b> dans la bibliothèque pour le voir en vidéo, ou clique sur « Voir l'effet en vidéo » dans les réglages. La première vidéo prend quelques secondes à calculer.</p>
+</section>
+
+<section id="timeline">
+  <h2>7. La timeline</h2>
+  <ul>
+    <li>Glisse une barre pour la déplacer dans le temps, ou vers une autre piste.</li>
+    <li>Tire sur ses bords pour la raccourcir ou l'allonger. Les barres s'aimantent entre elles.</li>
+    <li>La piste la plus haute passe devant les autres.</li>
+    <li>Clique sur la règle graduée pour placer la tête de lecture. Le curseur de zoom règle l'échelle.</li>
+  </ul>
+</section>
+
+<section id="formats">
+  <h2>8. Les formats</h2>
+  <p>Vertical (9:16), paysage (16:9), carré, portrait (4:5) ou sur mesure : change le format dans les réglages du projet et tout s'adapte.</p>
+  <p>Si un élément doit être placé autrement dans un format précis, coche <b>Modifier seulement en format …</b> avant de le régler : le changement ne vaudra que pour ce format.</p>
+</section>
+
+<section id="visionner">
+  <h2>9. Visionner et exporter</h2>
+  <ul>
+    <li><b>▶ Visionner</b> (ou la touche <code>V</code>) : tout le montage en plein écran, avec le son, en boucle. Tu peux déplacer le curseur sans arrêter la lecture. <code>Échap</code> ou <b>Fermer</b> pour revenir.</li>
+    <li><b>Exporter la vidéo</b> : crée un fichier MP4 dans le dossier <code>exports</code> du logiciel (à côté des dossiers <code>Windows</code>, <code>Mac</code> et <code>Linux</code>). La progression s'affiche en haut, puis un lien vers le fichier.</li>
+  </ul>
+</section>
+
+<section id="claude">
+  <h2>10. Travailler avec Claude</h2>
+  <p>Claude, l'assistant d'Anthropic, peut créer, modifier et exporter tes projets grâce au serveur MCP du logiciel (<code>http://localhost:3000/mcp</code>). Le branchement est décrit dans <code>docs/INSTALLATION.md</code>.</p>
+  <p>Garde l'éditeur ouvert pendant que Claude travaille : <b>il se met à jour tout seul</b> et tu vois le montage se construire. Si un changement ne te plaît pas, <code>Ctrl + Z</code> l'annule.</p>
+</section>
+
+<section id="fichiers">
+  <h2>11. Où sont mes fichiers ?</h2>
+  <p>Tes <b>vidéos exportées</b> sont dans le dossier <code>exports</code> du logiciel. La page d'accueil affiche son emplacement exact.</p>
+  <p>Ton travail est dans <code>Documents/Montage</code>. Les deux emplacements se changent dans le fichier <code>.env</code> du dossier du logiciel (lignes <code>MONTAGE_DOSSIER</code> et <code>MONTAGE_EXPORTS</code>) :</p>
+  <table>
+    <tr><th>Dossier</th><th>Contenu</th></tr>
+    <tr><td><code>medias</code></td><td>Tes images, musiques et vidéos importées</td></tr>
+    <tr><td><code>projets</code></td><td>Tes projets, et leurs anciennes versions dans <code>projets/.sauvegardes</code></td></tr>
+  </table>
+  <p>Pour sauvegarder ton travail ou le retrouver sur un autre ordinateur, copie simplement ce dossier.</p>
+</section>
+
+<section id="raccourcis">
+  <h2>12. Raccourcis clavier</h2>
+  <table>
+    <tr><th>Touche</th><th>Action</th></tr>
+    <tr><td><code>Espace</code></td><td>Lecture / pause</td></tr>
+    <tr><td><code>V</code></td><td>Visionner tout le montage</td></tr>
+    <tr><td><code>Ctrl + Z</code></td><td>Annuler</td></tr>
+    <tr><td><code>Ctrl + Maj + Z</code> ou <code>Ctrl + Y</code></td><td>Rétablir</td></tr>
+    <tr><td><code>Ctrl + D</code></td><td>Dupliquer l'élément</td></tr>
+    <tr><td><code>Suppr</code></td><td>Supprimer l'élément</td></tr>
+    <tr><td><code>Échap</code></td><td>Désélectionner, ou fermer le visionnage</td></tr>
+  </table>
+  <p>Sur Mac, <code>Cmd</code> remplace <code>Ctrl</code>.</p>
+</section>
+
+<section id="problemes">
+  <h2>13. En cas de problème</h2>
+  <ul>
+    <li><b>La page ne s'ouvre pas</b> : vérifie que la fenêtre du logiciel est ouverte, attends quelques secondes et recharge la page.</li>
+    <li><b>« Aperçu figé »</b> : une saisie est incomplète ; l'éditeur indique quoi corriger, puis l'aperçu repart.</li>
+    <li><b>Un projet est abîmé</b> : ses anciennes versions sont dans <code>projets/.sauvegardes</code>.</li>
+    <li><b>L'export échoue</b> : lis le message affiché en haut ; la plupart des cas sont décrits dans <code>docs/INSTALLATION.md</code>, section « Dépannage ».</li>
+  </ul>
+  <p class="astuce">Ce logiciel est partagé gratuitement, sous licence MIT, sans assistance garantie.</p>
+</section>
+</main>
+</body>
+</html>

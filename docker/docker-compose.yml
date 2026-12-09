@@ -1,0 +1,29 @@
+# Version Docker (facultative) du logiciel de montage. Utilisé par docker/Demarrer.bat (Windows)
+# et docker/demarrer.sh (Linux, Mac), lancés avec --project-directory sur le dossier du logiciel.
+name: montage-video
+
+services:
+  montage:
+    build:
+      # Construit à partir du dossier « code » ; le chemin du Dockerfile est relatif à ce dossier.
+      context: code
+      dockerfile: ../docker/Dockerfile
+    image: montage-video:local
+    container_name: montage-video
+    # Sous Linux, demarrer.sh note ton identité dans .env : les fichiers créés t'appartiennent.
+    # Sous Windows, ces valeurs sont absentes et le conteneur garde son utilisateur habituel.
+    user: "${UID_HOTE:-0}:${GID_HOTE:-0}"
+    ports:
+      # Accessible uniquement depuis ton PC.
+      - "127.0.0.1:${PORT:-3000}:3000"
+    volumes:
+      # Ton dossier de travail (projets, médias, effets perso, exports). Réglé dans le fichier .env.
+      - "${MONTAGE_DOSSIER:-./donnees}:/donnees"
+    environment:
+      # auto : carte graphique si possible, sinon processeur. cpu : toujours le processeur.
+      - ENCODEUR=${ENCODEUR:-auto}
+      # Images calculées en même temps pendant un export ; vide = automatique. 2 ou 3 sur un Mac 16 Go.
+      - CONCURRENCE=${CONCURRENCE:-}
+      # Dossier personnel inscriptible quel que soit l'utilisateur (le navigateur du moteur en a besoin).
+      - HOME=/tmp
+    restart: unless-stopped

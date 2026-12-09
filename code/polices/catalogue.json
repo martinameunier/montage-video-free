@@ -1,0 +1,43 @@
+{
+  "_info": "Polices libres (licence SIL Open Font License 1.1 ou Apache 2.0), installées depuis Fontsource. Pour en ajouter une : ajouter une entrée ici et le paquet @fontsource/<id> dans package.json.",
+  "categories": {
+    "accroche": "Accroches et questions (sans empattement, grasses)",
+    "narration": "Narration, citations, mentions de fin (à empattement)",
+    "titre": "Titres de fantasy, titres d’œuvres",
+    "manga": "Onomatopées, effets manga, tampons",
+    "pixel": "Style jeu vidéo pixel art",
+    "machine": "Machine à écrire, documents, dossiers",
+    "manuscrit": "Écriture à la main, notes",
+    "interface": "Texte neutre et lisible"
+  },
+  "polices": [
+    { "id": "montserrat", "nom": "Montserrat", "categorie": "accroche", "licence": "OFL-1.1", "graisses": [400, 700, 800, 900], "styles": ["normal", "italic"] },
+    { "id": "poppins", "nom": "Poppins", "categorie": "accroche", "licence": "OFL-1.1", "graisses": [400, 700, 800, 900], "styles": ["normal", "italic"] },
+    { "id": "anton", "nom": "Anton", "categorie": "accroche", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "bebas-neue", "nom": "Bebas Neue", "categorie": "accroche", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "oswald", "nom": "Oswald", "categorie": "accroche", "licence": "OFL-1.1", "graisses": [400, 700], "styles": ["normal"] },
+    { "id": "archivo-black", "nom": "Archivo Black", "categorie": "accroche", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "lora", "nom": "Lora", "categorie": "narration", "licence": "OFL-1.1", "graisses": [400, 700], "styles": ["normal", "italic"] },
+    { "id": "playfair-display", "nom": "Playfair Display", "categorie": "narration", "licence": "OFL-1.1", "graisses": [400, 700, 900], "styles": ["normal", "italic"] },
+    { "id": "eb-garamond", "nom": "EB Garamond", "categorie": "narration", "licence": "OFL-1.1", "graisses": [400, 700], "styles": ["normal", "italic"] },
+    { "id": "cormorant-garamond", "nom": "Cormorant Garamond", "categorie": "narration", "licence": "OFL-1.1", "graisses": [400, 700], "styles": ["normal", "italic"] },
+    { "id": "im-fell-english", "nom": "IM Fell English", "categorie": "narration", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal", "italic"] },
+    { "id": "cinzel", "nom": "Cinzel", "categorie": "titre", "licence": "OFL-1.1", "graisses": [400, 700, 900], "styles": ["normal"] },
+    { "id": "cinzel-decorative", "nom": "Cinzel Decorative", "categorie": "titre", "licence": "OFL-1.1", "graisses": [400, 700, 900], "styles": ["normal"] },
+    { "id": "medievalsharp", "nom": "MedievalSharp", "categorie": "titre", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "uncial-antiqua", "nom": "Uncial Antiqua", "categorie": "titre", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "bangers", "nom": "Bangers", "categorie": "manga", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "luckiest-guy", "nom": "Luckiest Guy", "categorie": "manga", "licence": "Apache-2.0", "graisses": [400], "styles": ["normal"] },
+    { "id": "bungee", "nom": "Bungee", "categorie": "manga", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "permanent-marker", "nom": "Permanent Marker", "categorie": "manga", "licence": "Apache-2.0", "graisses": [400], "styles": ["normal"] },
+    { "id": "press-start-2p", "nom": "Press Start 2P", "categorie": "pixel", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "vt323", "nom": "VT323", "categorie": "pixel", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "silkscreen", "nom": "Silkscreen", "categorie": "pixel", "licence": "OFL-1.1", "graisses": [400, 700], "styles": ["normal"] },
+    { "id": "pixelify-sans", "nom": "Pixelify Sans", "categorie": "pixel", "licence": "OFL-1.1", "graisses": [400, 700], "styles": ["normal"] },
+    { "id": "special-elite", "nom": "Special Elite", "categorie": "machine", "licence": "Apache-2.0", "graisses": [400], "styles": ["normal"] },
+    { "id": "courier-prime", "nom": "Courier Prime", "categorie": "machine", "licence": "OFL-1.1", "graisses": [400, 700], "styles": ["normal", "italic"] },
+    { "id": "caveat", "nom": "Caveat", "categorie": "manuscrit", "licence": "OFL-1.1", "graisses": [400, 700], "styles": ["normal"] },
+    { "id": "patrick-hand", "nom": "Patrick Hand", "categorie": "manuscrit", "licence": "OFL-1.1", "graisses": [400], "styles": ["normal"] },
+    { "id": "inter", "nom": "Inter", "categorie": "interface", "licence": "OFL-1.1", "graisses": [400, 600, 700], "styles": ["normal", "italic"] }
+  ]
+}

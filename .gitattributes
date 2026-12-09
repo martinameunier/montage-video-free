@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.woff2 binary
+*.sh text eol=lf
+*.command text eol=lf
+# PowerShell 5.1 (Windows) lit les scripts sans BOM en ANSI : installer.ps1 garde son BOM UTF-8.
+*.ps1 text eol=crlf
